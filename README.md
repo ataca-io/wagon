@@ -36,7 +36,7 @@ For other prebuilt archives, see [wagon releases](https://github.com/ataca-io/wa
 
 ### Install with Go
 
-With Go 1.27 or later installed, run:
+With Go 1.27.4 or later installed, run:
 
 ```sh
 go install github.com/ataca-io/wagon@latest
@@ -555,7 +555,7 @@ Use these exit codes to handle command results in scripts:
 
 ## Develop wagon
 
-With Go 1.27 or later installed, use these development commands:
+With Go 1.27.4 or later installed, use these development commands:
 
 | Command | Action |
 |---|---|
